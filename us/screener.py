@@ -179,6 +179,7 @@ def main():
 
     daily, weekly, daily_win, weekly_win, failed, stale = [], [], [], [], [], 0
     filtered_by_drop = 0
+    near = {"daily": [], "weekly": []}
     for sym, bars, src, _, err in rows:
         if err or not bars:
             failed.append({"symbol": sym, "error": err})
@@ -196,6 +197,8 @@ def main():
         for dest, dest_win, series in ((daily, daily_win, bars), (weekly, weekly_win, to_weekly(bars))):
             cnt, wlen, wdrop = bearish_in_window(series, WINDOW)
             n = bearish_streak(series)
+            if THRESHOLD - 2 <= n < THRESHOLD:
+                near["daily" if series is bars else "weekly"].append({**common, **describe(series, n)})
             if n >= THRESHOLD:
                 d = describe(series, n)
                 if MAX_DROP is not None and d["drop_pct"] is not None and d["drop_pct"] >= MAX_DROP:
@@ -233,6 +236,8 @@ def main():
         "failed": failed,
         "daily": daily,
         "weekly": weekly,
+        "near_daily": sorted(near["daily"], key=key),
+        "near_weekly": sorted(near["weekly"], key=key),
         "daily_window": daily_win,
         "weekly_window": weekly_win,
     }
