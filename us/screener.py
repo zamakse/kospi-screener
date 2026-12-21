@@ -198,13 +198,15 @@ def main():
             cnt, wlen, wdrop = bearish_in_window(series, WINDOW)
             n = bearish_streak(series)
             if THRESHOLD - 2 <= n < THRESHOLD:
-                near["daily" if series is bars else "weekly"].append({**common, **describe(series, n)})
+                near["daily" if series is bars else "weekly"].append({**common, **describe(series, n),
+                    "recent_bars": [{k: (round(v, 2) if isinstance(v, float) else v) for k, v in b.items()} for b in series[-n - 2:]]})
             if n >= THRESHOLD:
                 d = describe(series, n)
                 if MAX_DROP is not None and d["drop_pct"] is not None and d["drop_pct"] >= MAX_DROP:
                     filtered_by_drop += 1
                 else:
-                    dest.append({**common, **d, "bearish_in_window": cnt})
+                    dest.append({**common, **d, "bearish_in_window": cnt,
+                                 "recent_bars": [{k: (round(v, 2) if isinstance(v, float) else v) for k, v in b.items()} for b in series[-n - 2:]]})
             if WINDOW_MIN is not None and wlen == WINDOW and cnt >= int(WINDOW_MIN):
                 dest_win.append({**common, "bearish_in_window": cnt, "window": WINDOW, "streak": n,
                                  "drop_pct": wdrop, "close": round(series[-1]["close"], 2)})
