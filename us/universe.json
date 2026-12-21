@@ -1,0 +1,516 @@
+{
+ "name": "S&P 100 (GOOG 중복 제외)",
+ "as_of": "2026년 중반 구성 기준, 편입·편출은 수동 반영",
+ "stocks": [
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AMD",
+   "name": "AMD",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AMGN",
+   "name": "Amgen",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "BKNG",
+   "name": "Booking",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CHTR",
+   "name": "Charter",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CMCSA",
+   "name": "Comcast",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GILD",
+   "name": "Gilead",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet A",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "INTU",
+   "name": "Intuit",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "ISRG",
+   "name": "Intuitive Surgical",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "LIN",
+   "name": "Linde",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "MDLZ",
+   "name": "Mondelez",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "META",
+   "name": "Meta",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "PEP",
+   "name": "PepsiCo",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "PYPL",
+   "name": "PayPal",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "QCOM",
+   "name": "Qualcomm",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "SBUX",
+   "name": "Starbucks",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "TMUS",
+   "name": "T-Mobile US",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "TXN",
+   "name": "Texas Instruments",
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "ABBV",
+   "name": "AbbVie",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "ABT",
+   "name": "Abbott",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "ACN",
+   "name": "Accenture",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AIG",
+   "name": "AIG",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AMT",
+   "name": "American Tower",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AXP",
+   "name": "American Express",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BA",
+   "name": "Boeing",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BAC",
+   "name": "Bank of America",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BK",
+   "name": "BNY",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BLK",
+   "name": "BlackRock",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BMY",
+   "name": "Bristol-Myers",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BRK-B",
+   "name": "Berkshire B",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "C",
+   "name": "Citigroup",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CAT",
+   "name": "Caterpillar",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CL",
+   "name": "Colgate",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "COF",
+   "name": "Capital One",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "COP",
+   "name": "ConocoPhillips",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CVS",
+   "name": "CVS Health",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CVX",
+   "name": "Chevron",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "DE",
+   "name": "Deere",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "DHR",
+   "name": "Danaher",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "DIS",
+   "name": "Disney",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "DUK",
+   "name": "Duke Energy",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "EMR",
+   "name": "Emerson",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "F",
+   "name": "Ford",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "FDX",
+   "name": "FedEx",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GD",
+   "name": "General Dynamics",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GE",
+   "name": "GE Aerospace",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GM",
+   "name": "General Motors",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GS",
+   "name": "Goldman Sachs",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "HD",
+   "name": "Home Depot",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "HON",
+   "name": "Honeywell",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "JNJ",
+   "name": "J&J",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "KO",
+   "name": "Coca-Cola",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "LMT",
+   "name": "Lockheed Martin",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "LOW",
+   "name": "Lowe's",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MA",
+   "name": "Mastercard",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MCD",
+   "name": "McDonald's",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MDT",
+   "name": "Medtronic",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MET",
+   "name": "MetLife",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MMM",
+   "name": "3M",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MO",
+   "name": "Altria",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MRK",
+   "name": "Merck",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MS",
+   "name": "Morgan Stanley",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "NEE",
+   "name": "NextEra",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "NKE",
+   "name": "Nike",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "PFE",
+   "name": "Pfizer",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "PG",
+   "name": "P&G",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "PM",
+   "name": "Philip Morris",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RTX",
+   "name": "RTX",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SCHW",
+   "name": "Schwab",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SO",
+   "name": "Southern Co",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SPG",
+   "name": "Simon Property",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "T",
+   "name": "AT&T",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TGT",
+   "name": "Target",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TMO",
+   "name": "Thermo Fisher",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "UBER",
+   "name": "Uber",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "UNH",
+   "name": "UnitedHealth",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "UNP",
+   "name": "Union Pacific",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "UPS",
+   "name": "UPS",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "USB",
+   "name": "U.S. Bancorp",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "V",
+   "name": "Visa",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "VZ",
+   "name": "Verizon",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "WFC",
+   "name": "Wells Fargo",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "WMT",
+   "name": "Walmart",
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "XOM",
+   "name": "Exxon Mobil",
+   "exchange": "NYSE"
+  }
+ ]
+}
