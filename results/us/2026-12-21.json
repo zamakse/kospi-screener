@@ -1,0 +1,33 @@
+{
+ "generated_at": "2026-12-22T06:44:38+09:00",
+ "market_date": "2026-12-21",
+ "intraday_bar_dropped": false,
+ "threshold": 6,
+ "config": {
+  "연속_음봉_최소": 6,
+  "누적등락률_상한_퍼센트": 0,
+  "평균거래대금_하한_달러": 100000000,
+  "구간_봉수": 10,
+  "구간_음봉_최소": null
+ },
+ "universe": "S&P 100 (GOOG 중복 제외)",
+ "universe_as_of": "2026년 중반 구성 기준, 편입·편출은 수동 반영",
+ "excluded_by_drop_filter": 0,
+ "basis": "Yahoo Finance 일봉(미국 정규장, 분할 반영, 배당 미조정). 프리·애프터마켓 미반영. 날짜는 미국 동부 기준. 주봉 마지막 봉은 진행 중인 이번 주",
+ "sources": [
+  "fetch_yahoo"
+ ],
+ "universe_count": 102,
+ "skipped_stale": 0,
+ "failed_count": 1,
+ "failed": [
+  {
+   "symbol": "BK",
+   "error": "RuntimeError(\"fetch_yahoo: KeyError('timestamp') / fetch_stooq: KeyError('Date')\")"
+  }
+ ],
+ "daily": [],
+ "weekly": [],
+ "daily_window": [],
+ "weekly_window": []
+}
