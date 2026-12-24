@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:44:26+09:00",
- "market_date": "2026-12-21",
+ "generated_at": "2026-12-24T10:53:59+09:00",
+ "market_date": "2026-12-22",
  "intraday_bar_dropped": false,
  "threshold": 6,
  "config": {
@@ -35,14 +35,14 @@
    "name": "Salesforce",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 1425072210,
-   "avg_trading_value": 1813097056,
+   "trading_value": 1317077087,
+   "avg_trading_value": 1805676209,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -21.62,
-   "close": 155.35,
+   "drop_pct": -21.96,
+   "close": 154.69,
    "recent_bars": [
     {
      "date": "20261120",
@@ -85,12 +85,12 @@
      "volume": 61321900
     },
     {
-     "date": "20261221",
+     "date": "20261222",
      "open": 159.71,
      "high": 160.8,
-     "low": 155.0,
-     "close": 155.35,
-     "volume": 9173300
+     "low": 152.72,
+     "close": 154.69,
+     "volume": 17687600
     }
    ]
   },
@@ -99,14 +99,14 @@
    "name": "Adobe",
    "exchange": "NASDAQ",
    "nasdaq": true,
-   "trading_value": 887593890,
-   "avg_trading_value": 1257288332,
+   "trading_value": 770996280,
+   "avg_trading_value": 1242203803,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -13.71,
-   "close": 202.61,
+   "drop_pct": -12.31,
+   "close": 205.89,
    "recent_bars": [
     {
      "date": "20261120",
@@ -149,12 +149,12 @@
      "volume": 32886400
     },
     {
-     "date": "20261221",
+     "date": "20261222",
      "open": 206.01,
      "high": 208.07,
      "low": 201.45,
-     "close": 202.61,
-     "volume": 4380800
+     "close": 205.89,
+     "volume": 8125500
     }
    ]
   },
@@ -163,14 +163,14 @@
    "name": "Home Depot",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 1187830819,
-   "avg_trading_value": 1718942850,
+   "trading_value": 905537782,
+   "avg_trading_value": 1644515300,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -9.55,
-   "close": 327.56,
+   "drop_pct": -8.76,
+   "close": 330.44,
    "recent_bars": [
     {
      "date": "20261120",
@@ -213,12 +213,12 @@
      "volume": 27804200
     },
     {
-     "date": "20261221",
+     "date": "20261222",
      "open": 330.67,
      "high": 332.79,
      "low": 327.07,
-     "close": 327.56,
-     "volume": 3626300
+     "close": 330.44,
+     "volume": 6366700
     }
    ]
   },
@@ -227,14 +227,14 @@
    "name": "Capital One",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 863298839,
-   "avg_trading_value": 854834482,
+   "trading_value": 742715381,
+   "avg_trading_value": 853065540,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -7.87,
-   "close": 170.37,
+   "drop_pct": -8.14,
+   "close": 169.88,
    "recent_bars": [
     {
      "date": "20261120",
@@ -277,76 +277,12 @@
      "volume": 30295200
     },
     {
-     "date": "20261221",
+     "date": "20261222",
      "open": 170.87,
      "high": 171.47,
-     "low": 168.8,
-     "close": 170.37,
-     "volume": 5067200
-    }
-   ]
-  },
-  {
-   "code": "SPG",
-   "name": "Simon Property",
-   "exchange": "NYSE",
-   "nasdaq": false,
-   "trading_value": 286069541,
-   "avg_trading_value": 342041185,
-   "low_liquidity": false,
-   "streak": 4,
-   "capped": false,
-   "start_date": "20261204",
-   "drop_pct": -6.69,
-   "close": 219.53,
-   "recent_bars": [
-    {
-     "date": "20261120",
-     "open": 234.39,
-     "high": 234.83,
-     "low": 223.91,
-     "close": 224.35,
-     "volume": 6504400
-    },
-    {
-     "date": "20261127",
-     "open": 225.73,
-     "high": 235.91,
-     "low": 224.16,
-     "close": 235.27,
-     "volume": 4075700
-    },
-    {
-     "date": "20261204",
-     "open": 235.8,
-     "high": 236.39,
-     "low": 228.25,
-     "close": 232.59,
-     "volume": 7677400
-    },
-    {
-     "date": "20261211",
-     "open": 234.17,
-     "high": 234.48,
-     "low": 225.99,
-     "close": 227.78,
-     "volume": 7555700
-    },
-    {
-     "date": "20261218",
-     "open": 229.62,
-     "high": 229.62,
-     "low": 216.03,
-     "close": 221.65,
-     "volume": 9388600
-    },
-    {
-     "date": "20261221",
-     "open": 221.05,
-     "high": 221.35,
-     "low": 219.18,
-     "close": 219.53,
-     "volume": 1303100
+     "low": 168.15,
+     "close": 169.88,
+     "volume": 9439200
     }
    ]
   },
@@ -355,14 +291,14 @@
    "name": "American Express",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 1189703202,
-   "avg_trading_value": 894161121,
+   "trading_value": 1037261747,
+   "avg_trading_value": 900731116,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -5.33,
-   "close": 299.53,
+   "drop_pct": -5.09,
+   "close": 300.29,
    "recent_bars": [
     {
      "date": "20261120",
@@ -405,140 +341,12 @@
      "volume": 19153000
     },
     {
-     "date": "20261221",
+     "date": "20261222",
      "open": 304.5,
      "high": 305.72,
-     "low": 299.15,
-     "close": 299.53,
-     "volume": 3971900
-    }
-   ]
-  },
-  {
-   "code": "CL",
-   "name": "Colgate",
-   "exchange": "NYSE",
-   "nasdaq": false,
-   "trading_value": 740377856,
-   "avg_trading_value": 561069133,
-   "low_liquidity": false,
-   "streak": 4,
-   "capped": false,
-   "start_date": "20261204",
-   "drop_pct": -5.24,
-   "close": 94.53,
-   "recent_bars": [
-    {
-     "date": "20261120",
-     "open": 100.0,
-     "high": 101.81,
-     "low": 95.93,
-     "close": 98.71,
-     "volume": 33063900
-    },
-    {
-     "date": "20261127",
-     "open": 95.2,
-     "high": 100.5,
-     "low": 94.98,
-     "close": 99.76,
-     "volume": 21254400
-    },
-    {
-     "date": "20261204",
-     "open": 99.85,
-     "high": 100.33,
-     "low": 96.65,
-     "close": 99.08,
-     "volume": 24103400
-    },
-    {
-     "date": "20261211",
-     "open": 100.11,
-     "high": 100.41,
-     "low": 95.81,
-     "close": 96.65,
-     "volume": 29263300
-    },
-    {
-     "date": "20261218",
-     "open": 97.42,
-     "high": 97.6,
-     "low": 92.93,
-     "close": 95.2,
-     "volume": 33988400
-    },
-    {
-     "date": "20261221",
-     "open": 94.69,
-     "high": 95.32,
-     "low": 93.83,
-     "close": 94.53,
-     "volume": 7832200
-    }
-   ]
-  },
-  {
-   "code": "KO",
-   "name": "Coca-Cola",
-   "exchange": "NYSE",
-   "nasdaq": false,
-   "trading_value": 1541177837,
-   "avg_trading_value": 2021410138,
-   "low_liquidity": false,
-   "streak": 4,
-   "capped": false,
-   "start_date": "20261204",
-   "drop_pct": -4.74,
-   "close": 92.78,
-   "recent_bars": [
-    {
-     "date": "20261120",
-     "open": 100.01,
-     "high": 100.56,
-     "low": 94.73,
-     "close": 96.99,
-     "volume": 103870100
-    },
-    {
-     "date": "20261127",
-     "open": 94.6,
-     "high": 98.78,
-     "low": 94.6,
-     "close": 97.4,
-     "volume": 85957400
-    },
-    {
-     "date": "20261204",
-     "open": 97.4,
-     "high": 97.56,
-     "low": 93.61,
-     "close": 95.72,
-     "volume": 113017000
-    },
-    {
-     "date": "20261211",
-     "open": 96.68,
-     "high": 97.19,
-     "low": 93.96,
-     "close": 94.18,
-     "volume": 85653100
-    },
-    {
-     "date": "20261218",
-     "open": 94.4,
-     "high": 94.5,
-     "low": 91.69,
-     "close": 93.38,
-     "volume": 113921600
-    },
-    {
-     "date": "20261221",
-     "open": 93.0,
-     "high": 93.33,
-     "low": 92.14,
-     "close": 92.78,
-     "volume": 16611100
+     "low": 298.15,
+     "close": 300.29,
+     "volume": 7426100
     }
    ]
   }

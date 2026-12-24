@@ -1,0 +1,356 @@
+{
+ "generated_at": "2026-12-24T10:53:59+09:00",
+ "market_date": "2026-12-22",
+ "intraday_bar_dropped": false,
+ "threshold": 6,
+ "config": {
+  "연속_음봉_최소": 6,
+  "누적등락률_상한_퍼센트": 0,
+  "평균거래대금_하한_달러": 100000000,
+  "구간_봉수": 10,
+  "구간_음봉_최소": null
+ },
+ "universe": "S&P 100 (GOOG 중복 제외)",
+ "universe_as_of": "2026년 중반 구성 기준, 편입·편출은 수동 반영",
+ "excluded_by_drop_filter": 0,
+ "basis": "Yahoo Finance 일봉(미국 정규장, 분할 반영, 배당 미조정). 프리·애프터마켓 미반영. 날짜는 미국 동부 기준. 주봉 마지막 봉은 진행 중인 이번 주",
+ "sources": [
+  "fetch_yahoo"
+ ],
+ "universe_count": 102,
+ "skipped_stale": 0,
+ "failed_count": 1,
+ "failed": [
+  {
+   "symbol": "BK",
+   "error": "RuntimeError(\"fetch_yahoo: KeyError('timestamp') / fetch_stooq: KeyError('Date')\")"
+  }
+ ],
+ "daily": [],
+ "weekly": [],
+ "near_daily": [],
+ "near_weekly": [
+  {
+   "code": "CRM",
+   "name": "Salesforce",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 1317077087,
+   "avg_trading_value": 1805676209,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -21.96,
+   "close": 154.69,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 217.92,
+     "high": 219.2,
+     "low": 179.92,
+     "close": 180.62,
+     "volume": 46159600
+    },
+    {
+     "date": "20261127",
+     "open": 183.31,
+     "high": 200.39,
+     "low": 181.68,
+     "close": 198.21,
+     "volume": 23693300
+    },
+    {
+     "date": "20261204",
+     "open": 196.08,
+     "high": 197.9,
+     "low": 167.88,
+     "close": 180.23,
+     "volume": 69865600
+    },
+    {
+     "date": "20261211",
+     "open": 184.3,
+     "high": 186.47,
+     "low": 163.75,
+     "close": 164.55,
+     "volume": 42046700
+    },
+    {
+     "date": "20261218",
+     "open": 166.0,
+     "high": 168.88,
+     "low": 153.53,
+     "close": 157.66,
+     "volume": 61321900
+    },
+    {
+     "date": "20261222",
+     "open": 159.71,
+     "high": 160.8,
+     "low": 152.72,
+     "close": 154.69,
+     "volume": 17687600
+    }
+   ]
+  },
+  {
+   "code": "ADBE",
+   "name": "Adobe",
+   "exchange": "NASDAQ",
+   "nasdaq": true,
+   "trading_value": 770996280,
+   "avg_trading_value": 1242203803,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -12.31,
+   "close": 205.89,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 246.1,
+     "high": 251.34,
+     "low": 216.95,
+     "close": 217.71,
+     "volume": 21615400
+    },
+    {
+     "date": "20261127",
+     "open": 220.11,
+     "high": 237.0,
+     "low": 218.0,
+     "close": 234.79,
+     "volume": 13150100
+    },
+    {
+     "date": "20261204",
+     "open": 232.33,
+     "high": 232.8,
+     "low": 213.38,
+     "close": 218.6,
+     "volume": 21321200
+    },
+    {
+     "date": "20261211",
+     "open": 221.15,
+     "high": 227.29,
+     "low": 197.42,
+     "close": 207.89,
+     "volume": 45747200
+    },
+    {
+     "date": "20261218",
+     "open": 209.22,
+     "high": 213.07,
+     "low": 194.89,
+     "close": 205.09,
+     "volume": 32886400
+    },
+    {
+     "date": "20261222",
+     "open": 206.01,
+     "high": 208.07,
+     "low": 201.45,
+     "close": 205.89,
+     "volume": 8125500
+    }
+   ]
+  },
+  {
+   "code": "HD",
+   "name": "Home Depot",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 905537782,
+   "avg_trading_value": 1644515300,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -8.76,
+   "close": 330.44,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 348.52,
+     "high": 349.73,
+     "low": 330.31,
+     "close": 339.04,
+     "volume": 31531400
+    },
+    {
+     "date": "20261127",
+     "open": 342.48,
+     "high": 363.65,
+     "low": 339.25,
+     "close": 362.15,
+     "volume": 21011900
+    },
+    {
+     "date": "20261204",
+     "open": 362.27,
+     "high": 363.36,
+     "low": 348.0,
+     "close": 356.79,
+     "volume": 22981700
+    },
+    {
+     "date": "20261211",
+     "open": 359.96,
+     "high": 360.0,
+     "low": 342.0,
+     "close": 346.02,
+     "volume": 19615400
+    },
+    {
+     "date": "20261218",
+     "open": 348.04,
+     "high": 348.52,
+     "low": 323.23,
+     "close": 332.2,
+     "volume": 27804200
+    },
+    {
+     "date": "20261222",
+     "open": 330.67,
+     "high": 332.79,
+     "low": 327.07,
+     "close": 330.44,
+     "volume": 6366700
+    }
+   ]
+  },
+  {
+   "code": "COF",
+   "name": "Capital One",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 742715381,
+   "avg_trading_value": 853065540,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -8.14,
+   "close": 169.88,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 194.54,
+     "high": 195.44,
+     "low": 178.06,
+     "close": 178.66,
+     "volume": 28673700
+    },
+    {
+     "date": "20261127",
+     "open": 182.0,
+     "high": 186.8,
+     "low": 176.49,
+     "close": 184.93,
+     "volume": 14805100
+    },
+    {
+     "date": "20261204",
+     "open": 184.98,
+     "high": 186.86,
+     "low": 176.0,
+     "close": 177.09,
+     "volume": 19080000
+    },
+    {
+     "date": "20261211",
+     "open": 178.29,
+     "high": 180.27,
+     "low": 168.79,
+     "close": 169.67,
+     "volume": 28771800
+    },
+    {
+     "date": "20261218",
+     "open": 170.99,
+     "high": 173.36,
+     "low": 162.32,
+     "close": 170.95,
+     "volume": 30295200
+    },
+    {
+     "date": "20261222",
+     "open": 170.87,
+     "high": 171.47,
+     "low": 168.15,
+     "close": 169.88,
+     "volume": 9439200
+    }
+   ]
+  },
+  {
+   "code": "AXP",
+   "name": "American Express",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 1037261747,
+   "avg_trading_value": 900731116,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -5.09,
+   "close": 300.29,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 320.21,
+     "high": 321.1,
+     "low": 300.9,
+     "close": 301.7,
+     "volume": 15528200
+    },
+    {
+     "date": "20261127",
+     "open": 308.08,
+     "high": 317.83,
+     "low": 302.35,
+     "close": 316.4,
+     "volume": 9486100
+    },
+    {
+     "date": "20261204",
+     "open": 317.0,
+     "high": 321.99,
+     "low": 308.18,
+     "close": 309.04,
+     "volume": 13552900
+    },
+    {
+     "date": "20261211",
+     "open": 309.81,
+     "high": 316.82,
+     "low": 300.18,
+     "close": 300.52,
+     "volume": 12904600
+    },
+    {
+     "date": "20261218",
+     "open": 303.45,
+     "high": 307.56,
+     "low": 286.0,
+     "close": 302.22,
+     "volume": 19153000
+    },
+    {
+     "date": "20261222",
+     "open": 304.5,
+     "high": 305.72,
+     "low": 298.15,
+     "close": 300.29,
+     "volume": 7426100
+    }
+   ]
+  }
+ ],
+ "daily_window": [],
+ "weekly_window": []
+}
