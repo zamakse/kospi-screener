@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:53:59+09:00",
- "market_date": "2026-12-22",
+ "generated_at": "2026-12-25T10:49:04+09:00",
+ "market_date": "2026-12-23",
  "intraday_bar_dropped": false,
  "threshold": 6,
  "config": {
@@ -23,26 +23,155 @@
  "failed": [
   {
    "symbol": "BK",
-   "error": "RuntimeError(\"fetch_yahoo: KeyError('timestamp') / fetch_stooq: KeyError('Date')\")"
+   "error": "RuntimeError('fetch_yahoo: KeyError(\\'timestamp\\') / fetch_stooq: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host=\\'stooq.com\\', port=443): Max retries exceeded with url: /q/d/l/?s=bk.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host=\\'stooq.com\\', port=443) at 0x7fca7f24aa80>, \\'Connection to stooq.com timed out. (connect timeout=20)\\'))\"))')"
   }
  ],
  "daily": [],
  "weekly": [],
- "near_daily": [],
+ "near_daily": [
+  {
+   "code": "CRM",
+   "name": "Salesforce",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 1061373821,
+   "avg_trading_value": 1814930451,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261218",
+   "drop_pct": -3.42,
+   "close": 153.8,
+   "recent_bars": [
+    {
+     "date": "20261216",
+     "open": 158.85,
+     "high": 159.94,
+     "low": 153.53,
+     "close": 156.77,
+     "volume": 15089800
+    },
+    {
+     "date": "20261217",
+     "open": 157.16,
+     "high": 159.57,
+     "low": 155.83,
+     "close": 159.24,
+     "volume": 10743100
+    },
+    {
+     "date": "20261218",
+     "open": 159.16,
+     "high": 160.45,
+     "low": 156.46,
+     "close": 157.66,
+     "volume": 17832500
+    },
+    {
+     "date": "20261221",
+     "open": 159.71,
+     "high": 160.8,
+     "low": 155.0,
+     "close": 155.35,
+     "volume": 9173300
+    },
+    {
+     "date": "20261222",
+     "open": 155.47,
+     "high": 156.44,
+     "low": 152.72,
+     "close": 154.69,
+     "volume": 8514300
+    },
+    {
+     "date": "20261223",
+     "open": 154.8,
+     "high": 155.23,
+     "low": 153.1,
+     "close": 153.8,
+     "volume": 6901000
+    }
+   ]
+  },
+  {
+   "code": "LLY",
+   "name": "Eli Lilly",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 2383841046,
+   "avg_trading_value": 4283258290,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261218",
+   "drop_pct": 0.32,
+   "close": 1329.23,
+   "recent_bars": [
+    {
+     "date": "20261216",
+     "open": 1332.13,
+     "high": 1341.06,
+     "low": 1320.0,
+     "close": 1331.11,
+     "volume": 3192800
+    },
+    {
+     "date": "20261217",
+     "open": 1320.0,
+     "high": 1331.5,
+     "low": 1315.25,
+     "close": 1325.0,
+     "volume": 2984400
+    },
+    {
+     "date": "20261218",
+     "open": 1322.0,
+     "high": 1326.34,
+     "low": 1285.35,
+     "close": 1315.0,
+     "volume": 5734600
+    },
+    {
+     "date": "20261221",
+     "open": 1316.99,
+     "high": 1319.55,
+     "low": 1294.03,
+     "close": 1314.47,
+     "volume": 3278000
+    },
+    {
+     "date": "20261222",
+     "open": 1332.82,
+     "high": 1346.5,
+     "low": 1312.35,
+     "close": 1321.72,
+     "volume": 2230700
+    },
+    {
+     "date": "20261223",
+     "open": 1329.41,
+     "high": 1334.18,
+     "low": 1320.55,
+     "close": 1329.23,
+     "volume": 1793400
+    }
+   ]
+  }
+ ],
  "near_weekly": [
   {
    "code": "CRM",
    "name": "Salesforce",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 1317077087,
-   "avg_trading_value": 1805676209,
+   "trading_value": 1061373821,
+   "avg_trading_value": 1814930451,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -21.96,
-   "close": 154.69,
+   "drop_pct": -22.41,
+   "close": 153.8,
    "recent_bars": [
     {
      "date": "20261120",
@@ -85,12 +214,12 @@
      "volume": 61321900
     },
     {
-     "date": "20261222",
+     "date": "20261223",
      "open": 159.71,
      "high": 160.8,
      "low": 152.72,
-     "close": 154.69,
-     "volume": 17687600
+     "close": 153.8,
+     "volume": 24588600
     }
    ]
   },
@@ -99,14 +228,14 @@
    "name": "Adobe",
    "exchange": "NASDAQ",
    "nasdaq": true,
-   "trading_value": 770996280,
-   "avg_trading_value": 1242203803,
+   "trading_value": 658324616,
+   "avg_trading_value": 1237014804,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -12.31,
-   "close": 205.89,
+   "drop_pct": -12.66,
+   "close": 205.06,
    "recent_bars": [
     {
      "date": "20261120",
@@ -149,76 +278,12 @@
      "volume": 32886400
     },
     {
-     "date": "20261222",
+     "date": "20261223",
      "open": 206.01,
      "high": 208.07,
      "low": 201.45,
-     "close": 205.89,
-     "volume": 8125500
-    }
-   ]
-  },
-  {
-   "code": "HD",
-   "name": "Home Depot",
-   "exchange": "NYSE",
-   "nasdaq": false,
-   "trading_value": 905537782,
-   "avg_trading_value": 1644515300,
-   "low_liquidity": false,
-   "streak": 4,
-   "capped": false,
-   "start_date": "20261204",
-   "drop_pct": -8.76,
-   "close": 330.44,
-   "recent_bars": [
-    {
-     "date": "20261120",
-     "open": 348.52,
-     "high": 349.73,
-     "low": 330.31,
-     "close": 339.04,
-     "volume": 31531400
-    },
-    {
-     "date": "20261127",
-     "open": 342.48,
-     "high": 363.65,
-     "low": 339.25,
-     "close": 362.15,
-     "volume": 21011900
-    },
-    {
-     "date": "20261204",
-     "open": 362.27,
-     "high": 363.36,
-     "low": 348.0,
-     "close": 356.79,
-     "volume": 22981700
-    },
-    {
-     "date": "20261211",
-     "open": 359.96,
-     "high": 360.0,
-     "low": 342.0,
-     "close": 346.02,
-     "volume": 19615400
-    },
-    {
-     "date": "20261218",
-     "open": 348.04,
-     "high": 348.52,
-     "low": 323.23,
-     "close": 332.2,
-     "volume": 27804200
-    },
-    {
-     "date": "20261222",
-     "open": 330.67,
-     "high": 332.79,
-     "low": 327.07,
-     "close": 330.44,
-     "volume": 6366700
+     "close": 205.06,
+     "volume": 11335900
     }
    ]
   },
@@ -227,14 +292,14 @@
    "name": "Capital One",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 742715381,
-   "avg_trading_value": 853065540,
+   "trading_value": 521116920,
+   "avg_trading_value": 841991032,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -8.14,
-   "close": 169.88,
+   "drop_pct": -7.62,
+   "close": 170.83,
    "recent_bars": [
     {
      "date": "20261120",
@@ -277,12 +342,12 @@
      "volume": 30295200
     },
     {
-     "date": "20261222",
+     "date": "20261223",
      "open": 170.87,
      "high": 171.47,
      "low": 168.15,
-     "close": 169.88,
-     "volume": 9439200
+     "close": 170.83,
+     "volume": 12489700
     }
    ]
   },
@@ -291,14 +356,14 @@
    "name": "American Express",
    "exchange": "NYSE",
    "nasdaq": false,
-   "trading_value": 1037261747,
-   "avg_trading_value": 900731116,
+   "trading_value": 925409378,
+   "avg_trading_value": 896715387,
    "low_liquidity": false,
    "streak": 4,
    "capped": false,
    "start_date": "20261204",
-   "drop_pct": -5.09,
-   "close": 300.29,
+   "drop_pct": -4.38,
+   "close": 302.54,
    "recent_bars": [
     {
      "date": "20261120",
@@ -341,12 +406,12 @@
      "volume": 19153000
     },
     {
-     "date": "20261222",
+     "date": "20261223",
      "open": 304.5,
      "high": 305.72,
      "low": 298.15,
-     "close": 300.29,
-     "volume": 7426100
+     "close": 302.54,
+     "volume": 10484900
     }
    ]
   }
