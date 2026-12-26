@@ -1,0 +1,165 @@
+{
+ "generated_at": "2026-12-26T10:45:12+09:00",
+ "market_date": "2026-12-24",
+ "intraday_bar_dropped": false,
+ "threshold": 6,
+ "config": {
+  "연속_음봉_최소": 6,
+  "누적등락률_상한_퍼센트": 0,
+  "평균거래대금_하한_달러": 100000000,
+  "구간_봉수": 10,
+  "구간_음봉_최소": null
+ },
+ "universe": "S&P 100 (GOOG 중복 제외)",
+ "universe_as_of": "2026년 중반 구성 기준, 편입·편출은 수동 반영",
+ "excluded_by_drop_filter": 0,
+ "basis": "Yahoo Finance 일봉(미국 정규장, 분할 반영, 배당 미조정). 프리·애프터마켓 미반영. 날짜는 미국 동부 기준. 주봉 마지막 봉은 진행 중인 이번 주",
+ "sources": [
+  "fetch_yahoo"
+ ],
+ "universe_count": 102,
+ "skipped_stale": 0,
+ "failed_count": 1,
+ "failed": [
+  {
+   "symbol": "BK",
+   "error": "RuntimeError(\"fetch_yahoo: KeyError('timestamp') / fetch_stooq: KeyError('Date')\")"
+  }
+ ],
+ "daily": [],
+ "weekly": [],
+ "near_daily": [
+  {
+   "code": "TGT",
+   "name": "Target",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 346494908,
+   "avg_trading_value": 676025647,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261221",
+   "drop_pct": -5.32,
+   "close": 157.95,
+   "recent_bars": [
+    {
+     "date": "20261217",
+     "open": 162.38,
+     "high": 163.49,
+     "low": 160.82,
+     "close": 163.19,
+     "volume": 2676300
+    },
+    {
+     "date": "20261218",
+     "open": 164.4,
+     "high": 168.19,
+     "low": 163.58,
+     "close": 166.83,
+     "volume": 8459600
+    },
+    {
+     "date": "20261221",
+     "open": 166.82,
+     "high": 166.86,
+     "low": 158.48,
+     "close": 159.19,
+     "volume": 4520600
+    },
+    {
+     "date": "20261222",
+     "open": 160.94,
+     "high": 161.94,
+     "low": 159.14,
+     "close": 160.64,
+     "volume": 2681300
+    },
+    {
+     "date": "20261223",
+     "open": 161.28,
+     "high": 161.32,
+     "low": 158.88,
+     "close": 160.39,
+     "volume": 3567500
+    },
+    {
+     "date": "20261224",
+     "open": 160.76,
+     "high": 161.38,
+     "low": 157.82,
+     "close": 157.95,
+     "volume": 2193700
+    }
+   ]
+  }
+ ],
+ "near_weekly": [
+  {
+   "code": "CRM",
+   "name": "Salesforce",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 625708638,
+   "avg_trading_value": 1787411657,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -20.96,
+   "close": 156.67,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 217.92,
+     "high": 219.2,
+     "low": 179.92,
+     "close": 180.62,
+     "volume": 46159600
+    },
+    {
+     "date": "20261127",
+     "open": 183.31,
+     "high": 200.39,
+     "low": 181.68,
+     "close": 198.21,
+     "volume": 23693300
+    },
+    {
+     "date": "20261204",
+     "open": 196.08,
+     "high": 197.9,
+     "low": 167.88,
+     "close": 180.23,
+     "volume": 69865600
+    },
+    {
+     "date": "20261211",
+     "open": 184.3,
+     "high": 186.47,
+     "low": 163.75,
+     "close": 164.55,
+     "volume": 42046700
+    },
+    {
+     "date": "20261218",
+     "open": 166.0,
+     "high": 168.88,
+     "low": 153.53,
+     "close": 157.66,
+     "volume": 61321900
+    },
+    {
+     "date": "20261224",
+     "open": 159.71,
+     "high": 160.8,
+     "low": 152.72,
+     "close": 156.67,
+     "volume": 28582400
+    }
+   ]
+  }
+ ],
+ "daily_window": [],
+ "weekly_window": []
+}
