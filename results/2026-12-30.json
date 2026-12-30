@@ -1,0 +1,110 @@
+{
+ "generated_at": "2026-12-30T20:11:12+09:00",
+ "market_date": "2026-12-30",
+ "is_today": true,
+ "threshold": 6,
+ "config": {
+  "연속_음봉_최소": 6,
+  "누적등락률_상한_퍼센트": 0,
+  "평균거래대금_하한_원": 3000000000,
+  "구간_봉수": 10,
+  "구간_음봉_최소": null
+ },
+ "excluded_by_drop_filter": 1,
+ "basis": "네이버 금융 일봉 (KRX 정규장 종가, 수정주가). NXT 시간외 미반영. 주봉은 일봉을 주 단위로 묶어 계산하며 마지막 봉은 진행 중인 이번 주",
+ "min_trading_value": 3000000000,
+ "listing_source": "listing_mobile_api",
+ "universe_count": 805,
+ "skipped_suspended": 25,
+ "failed_count": 0,
+ "daily": [
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "trading_value": 473034439000,
+   "avg_trading_value": 628191244100,
+   "market_cap": 64479300000000,
+   "low_liquidity": false,
+   "streak": 6,
+   "capped": false,
+   "start_date": "20261222",
+   "drop_pct": -11.48,
+   "close": 887000.0,
+   "bearish_in_window": 7
+  },
+  {
+   "code": "006200",
+   "name": "한국전자홀딩스",
+   "trading_value": 33082272,
+   "avg_trading_value": 36264034,
+   "market_cap": 12800000000,
+   "low_liquidity": true,
+   "streak": 6,
+   "capped": false,
+   "start_date": "20261222",
+   "drop_pct": -2.59,
+   "close": 1392.0,
+   "bearish_in_window": 9
+  }
+ ],
+ "weekly": [
+  {
+   "code": "024890",
+   "name": "대원화성",
+   "trading_value": 7942884,
+   "avg_trading_value": 25683202,
+   "market_cap": 10300000000,
+   "low_liquidity": true,
+   "streak": 10,
+   "capped": false,
+   "start_date": "20261030",
+   "drop_pct": -21.27,
+   "close": 1266.0,
+   "bearish_in_window": 10
+  },
+  {
+   "code": "090080",
+   "name": "평화산업",
+   "trading_value": 26447076,
+   "avg_trading_value": 79671001,
+   "market_cap": 35800000000,
+   "low_liquidity": true,
+   "streak": 7,
+   "capped": false,
+   "start_date": "20261120",
+   "drop_pct": -21.54,
+   "close": 652.0,
+   "bearish_in_window": 9
+  },
+  {
+   "code": "011300",
+   "name": "우성머티리얼스",
+   "trading_value": 28358421,
+   "avg_trading_value": 138370281,
+   "market_cap": 29200000000,
+   "low_liquidity": true,
+   "streak": 7,
+   "capped": false,
+   "start_date": "20261120",
+   "drop_pct": -21.28,
+   "close": 1417.0,
+   "bearish_in_window": 9
+  },
+  {
+   "code": "267850",
+   "name": "아시아나IDT",
+   "trading_value": 282548340,
+   "avg_trading_value": 2524848972,
+   "market_cap": 121900000000,
+   "low_liquidity": true,
+   "streak": 6,
+   "capped": false,
+   "start_date": "20261127",
+   "drop_pct": -21.12,
+   "close": 10980.0,
+   "bearish_in_window": 7
+  }
+ ],
+ "daily_window": [],
+ "weekly_window": []
+}
