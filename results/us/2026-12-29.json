@@ -1,0 +1,100 @@
+{
+ "generated_at": "2026-12-31T10:56:09+09:00",
+ "market_date": "2026-12-29",
+ "intraday_bar_dropped": false,
+ "threshold": 6,
+ "config": {
+  "연속_음봉_최소": 6,
+  "누적등락률_상한_퍼센트": 0,
+  "평균거래대금_하한_달러": 100000000,
+  "구간_봉수": 10,
+  "구간_음봉_최소": null
+ },
+ "universe": "S&P 100 (GOOG 중복 제외)",
+ "universe_as_of": "2026년 중반 구성 기준, 편입·편출은 수동 반영",
+ "excluded_by_drop_filter": 0,
+ "basis": "Yahoo Finance 일봉(미국 정규장, 분할 반영, 배당 미조정). 프리·애프터마켓 미반영. 날짜는 미국 동부 기준. 주봉 마지막 봉은 진행 중인 이번 주",
+ "sources": [
+  "fetch_yahoo"
+ ],
+ "universe_count": 102,
+ "skipped_stale": 0,
+ "failed_count": 1,
+ "failed": [
+  {
+   "symbol": "BK",
+   "error": "RuntimeError(\"fetch_yahoo: KeyError('timestamp') / fetch_stooq: KeyError('Date')\")"
+  }
+ ],
+ "daily": [],
+ "weekly": [],
+ "near_daily": [
+  {
+   "code": "SCHW",
+   "name": "Schwab",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 329448329,
+   "avg_trading_value": 963149873,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261223",
+   "drop_pct": 0.18,
+   "close": 94.92,
+   "recent_bars": [
+    {
+     "date": "20261221",
+     "open": 93.08,
+     "high": 94.42,
+     "low": 92.85,
+     "close": 94.04,
+     "volume": 9468300
+    },
+    {
+     "date": "20261222",
+     "open": 94.67,
+     "high": 95.31,
+     "low": 94.13,
+     "close": 94.75,
+     "volume": 8622700
+    },
+    {
+     "date": "20261223",
+     "open": 95.38,
+     "high": 95.69,
+     "low": 94.89,
+     "close": 95.33,
+     "volume": 7031600
+    },
+    {
+     "date": "20261224",
+     "open": 96.13,
+     "high": 96.14,
+     "low": 95.16,
+     "close": 95.54,
+     "volume": 2515500
+    },
+    {
+     "date": "20261228",
+     "open": 95.5,
+     "high": 95.56,
+     "low": 94.87,
+     "close": 95.2,
+     "volume": 3964300
+    },
+    {
+     "date": "20261229",
+     "open": 95.42,
+     "high": 95.74,
+     "low": 94.84,
+     "close": 94.92,
+     "volume": 3470800
+    }
+   ]
+  }
+ ],
+ "near_weekly": [],
+ "daily_window": [],
+ "weekly_window": []
+}
