@@ -1,0 +1,245 @@
+{
+ "generated_at": "2027-01-01T11:07:31+09:00",
+ "market_date": "2026-12-30",
+ "intraday_bar_dropped": false,
+ "threshold": 6,
+ "config": {
+  "연속_음봉_최소": 6,
+  "누적등락률_상한_퍼센트": 0,
+  "평균거래대금_하한_달러": 100000000,
+  "구간_봉수": 10,
+  "구간_음봉_최소": null
+ },
+ "universe": "S&P 100 (GOOG 중복 제외)",
+ "universe_as_of": "2026년 중반 구성 기준, 편입·편출은 수동 반영",
+ "excluded_by_drop_filter": 0,
+ "basis": "Yahoo Finance 일봉(미국 정규장, 분할 반영, 배당 미조정). 프리·애프터마켓 미반영. 날짜는 미국 동부 기준. 주봉 마지막 봉은 진행 중인 이번 주",
+ "sources": [
+  "fetch_yahoo"
+ ],
+ "universe_count": 102,
+ "skipped_stale": 0,
+ "failed_count": 1,
+ "failed": [
+  {
+   "symbol": "BK",
+   "error": "RuntimeError(\"fetch_yahoo: KeyError('timestamp') / fetch_stooq: KeyError('Date')\")"
+  }
+ ],
+ "daily": [],
+ "weekly": [],
+ "near_daily": [
+  {
+   "code": "SCHW",
+   "name": "Schwab",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 417820252,
+   "avg_trading_value": 926864958,
+   "low_liquidity": false,
+   "streak": 5,
+   "capped": false,
+   "start_date": "20261223",
+   "drop_pct": -1.35,
+   "close": 93.47,
+   "recent_bars": [
+    {
+     "date": "20261221",
+     "open": 93.08,
+     "high": 94.42,
+     "low": 92.85,
+     "close": 94.04,
+     "volume": 9468300
+    },
+    {
+     "date": "20261222",
+     "open": 94.67,
+     "high": 95.31,
+     "low": 94.13,
+     "close": 94.75,
+     "volume": 8622700
+    },
+    {
+     "date": "20261223",
+     "open": 95.38,
+     "high": 95.69,
+     "low": 94.89,
+     "close": 95.33,
+     "volume": 7031600
+    },
+    {
+     "date": "20261224",
+     "open": 96.13,
+     "high": 96.14,
+     "low": 95.16,
+     "close": 95.54,
+     "volume": 2515500
+    },
+    {
+     "date": "20261228",
+     "open": 95.5,
+     "high": 95.56,
+     "low": 94.87,
+     "close": 95.2,
+     "volume": 3964300
+    },
+    {
+     "date": "20261229",
+     "open": 95.42,
+     "high": 95.74,
+     "low": 94.84,
+     "close": 94.92,
+     "volume": 3470800
+    },
+    {
+     "date": "20261230",
+     "open": 94.69,
+     "high": 94.85,
+     "low": 93.24,
+     "close": 93.47,
+     "volume": 4470100
+    }
+   ]
+  },
+  {
+   "code": "TSLA",
+   "name": "Tesla",
+   "exchange": "NASDAQ",
+   "nasdaq": true,
+   "trading_value": 7643374080,
+   "avg_trading_value": 12171855817,
+   "low_liquidity": false,
+   "streak": 4,
+   "capped": false,
+   "start_date": "20261224",
+   "drop_pct": -1.64,
+   "close": 387.54,
+   "recent_bars": [
+    {
+     "date": "20261222",
+     "open": 387.29,
+     "high": 393.13,
+     "low": 382.68,
+     "close": 392.16,
+     "volume": 18430300
+    },
+    {
+     "date": "20261223",
+     "open": 391.64,
+     "high": 394.99,
+     "low": 385.16,
+     "close": 394.02,
+     "volume": 20909500
+    },
+    {
+     "date": "20261224",
+     "open": 399.25,
+     "high": 399.5,
+     "low": 393.0,
+     "close": 393.52,
+     "volume": 13762900
+    },
+    {
+     "date": "20261228",
+     "open": 389.03,
+     "high": 391.25,
+     "low": 379.78,
+     "close": 385.83,
+     "volume": 21959000
+    },
+    {
+     "date": "20261229",
+     "open": 385.59,
+     "high": 389.6,
+     "low": 382.97,
+     "close": 384.24,
+     "volume": 15702400
+    },
+    {
+     "date": "20261230",
+     "open": 388.0,
+     "high": 390.5,
+     "low": 382.33,
+     "close": 387.54,
+     "volume": 19722800
+    }
+   ]
+  }
+ ],
+ "near_weekly": [
+  {
+   "code": "CRM",
+   "name": "Salesforce",
+   "exchange": "NYSE",
+   "nasdaq": false,
+   "trading_value": 1067652158,
+   "avg_trading_value": 1714792360,
+   "low_liquidity": false,
+   "streak": 5,
+   "capped": false,
+   "start_date": "20261204",
+   "drop_pct": -22.83,
+   "close": 152.95,
+   "recent_bars": [
+    {
+     "date": "20261120",
+     "open": 217.92,
+     "high": 219.2,
+     "low": 179.92,
+     "close": 180.62,
+     "volume": 46159600
+    },
+    {
+     "date": "20261127",
+     "open": 183.31,
+     "high": 200.39,
+     "low": 181.68,
+     "close": 198.21,
+     "volume": 23693300
+    },
+    {
+     "date": "20261204",
+     "open": 196.08,
+     "high": 197.9,
+     "low": 167.88,
+     "close": 180.23,
+     "volume": 69865600
+    },
+    {
+     "date": "20261211",
+     "open": 184.3,
+     "high": 186.47,
+     "low": 163.75,
+     "close": 164.55,
+     "volume": 42046700
+    },
+    {
+     "date": "20261218",
+     "open": 166.0,
+     "high": 168.88,
+     "low": 153.53,
+     "close": 157.66,
+     "volume": 61321900
+    },
+    {
+     "date": "20261224",
+     "open": 159.71,
+     "high": 160.8,
+     "low": 152.72,
+     "close": 156.67,
+     "volume": 28582400
+    },
+    {
+     "date": "20261230",
+     "open": 155.2,
+     "high": 158.7,
+     "low": 152.84,
+     "close": 152.95,
+     "volume": 19861100
+    }
+   ]
+  }
+ ],
+ "daily_window": [],
+ "weekly_window": []
+}
